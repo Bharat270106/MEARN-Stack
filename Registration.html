@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Parul University - Student Registration Form</title>
+</head>
+<body>
+
+  <h1>Parul University</h1>
+  <h2>Student Registration Form</h2>
+  <p>Department of Computer Science &amp; Engineering</p>
+  <hr>
+
+  <form action="#" method="post" enctype="multipart/form-data">
+    <fieldset>
+      <legend>Personal Information</legend>
+
+      <label for="fullname">Full Name:</label>
+      <input type="text" id="fullname" name="fullname" placeholder="Enter full name" required>
+      <br><br>
+
+      <label for="enrollment">Enrollment Number:</label>
+      <input type="text" id="enrollment" name="enrollment" required>
+      <br><br>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" required>
+      <br><br>
+
+      <label for="mobile">Mobile Number:</label>
+      <input type="tel" id="mobile" name="mobile" required>
+      <br><br>
+
+      <label for="dob">Date of Birth:</label>
+      <input type="date" id="dob" name="dob" required>
+      <br><br>
+
+      <label>Gender:</label>
+      <input type="radio" id="male" name="gender" value="male">
+      <label for="male">Male</label>
+      <input type="radio" id="female" name="gender" value="female">
+      <label for="female">Female</label>
+      <input type="radio" id="other" name="gender" value="other">
+      <label for="other">Other</label>
+      <br><br>
+
+      <label for="address">Address:</label><br>
+      <textarea id="address" name="address" rows="4" cols="42"></textarea>
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+      <legend>Academic Information</legend>
+
+      <label for="branch">Branch:</label>
+      <select id="branch" name="branch" required>
+        <option value="">Select Branch</option>
+        <option value="cse">Computer Science &amp; Engineering</option>
+        <option value="it">Information Technology</option>
+        <option value="ece">Electronics &amp; Communication</option>
+        <option value="me">Mechanical Engineering</option>
+        <option value="ce">Civil Engineering</option>
+      </select>
+      <br><br>
+
+      <label for="semester">Semester:</label>
+      <select id="semester" name="semester">
+        <option value="1">1st Semester</option>
+        <option value="2">2nd Semester</option>
+        <option value="3">3rd Semester</option>
+        <option value="4">4th Semester</option>
+        <option value="5">5th Semester</option>
+        <option value="6" selected>6th Semester</option>
+        <option value="7">7th Semester</option>
+        <option value="8">8th Semester</option>
+      </select>
+      <br><br>
+
+      <label for="division">Division:</label>
+      <input type="text" id="division" name="division" value="6CSE6">
+      <br><br>
+
+      <label>Technical Skills:</label><br>
+      <input type="checkbox" id="html" name="skills" value="HTML">
+      <label for="html">HTML</label>
+      <input type="checkbox" id="css" name="skills" value="CSS">
+      <label for="css">CSS</label>
+      <input type="checkbox" id="js" name="skills" value="JavaScript">
+      <label for="js">JavaScript</label>
+      <input type="checkbox" id="python" name="skills" value="Python">
+      <label for="python">Python</label>
+      <input type="checkbox" id="java" name="skills" value="Java">
+      <label for="java">Java</label>
+      <input type="checkbox" id="sql" name="skills" value="SQL">
+      <label for="sql">SQL</label>
+      <br><br>
+
+      <label for="github">GitHub Profile:</label>
+      <input type="url" id="github" name="github" placeholder="https://github.com/username">
+      <br><br>
+
+      <label for="resume">Upload Resume:</label>
+      <input type="file" id="resume" name="resume">
+    </fieldset>
+
+    <br>
+    <!-- Bottom of the screenshot is cut off; standard form buttons included below -->
+    <input type="submit" value="Submit">
+    <input type="reset" value="Reset">
+  </form>
+
+</body>
+</html>
